@@ -7,9 +7,14 @@
     <link rel="icon" href="/frenzy-game/evolution.svg" />
     <link rel="preload" href="/frenzy-game/art/linocut.webp" as="image" />
 
+    <!-- Even if markup slipped through somewhere, only the game's own scripts can run. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' ws: wss: data: blob:; object-src 'none'; base-uri 'none'; form-action 'self'"
+    />
     <title>Frenzy Game</title>
-    <script type="module" crossorigin src="/frenzy-game/assets/index-BLz1cVbD.js"></script>
-    <link rel="stylesheet" crossorigin href="/frenzy-game/assets/index-CV7zUqde.css">
+    <script type="module" crossorigin src="/frenzy-game/assets/index-0w40vHHY.js"></script>
+    <link rel="stylesheet" crossorigin href="/frenzy-game/assets/index-EUjrFhRm.css">
   </head>
   <body>
     <main id="home">
@@ -100,6 +105,7 @@
             <i data-lucide="menu"></i>
           </button>
           <span id="clock"></span>
+          <div id="viewNote" class="panel" hidden><span>Press</span><kbd>I</kbd><span>for top-down</span></div>
         </div>
         <div id="viewRanks" role="group" aria-label="Live standings"></div>
         <div id="feed"></div>
@@ -129,7 +135,7 @@
               aria-hidden="true"
             >
               <path d="m3 7 9 9-9 9M15 7l9 9-9 9" /></svg
-            ><span id="nextPic"></span><b id="nextName"></b>
+            ><span id="nextPic"></span><b id="nextName"></b><span id="nextCount"></span>
           </div>
         </div>
         <div id="skills" class="panel">
@@ -144,7 +150,6 @@
         </div>
         <canvas id="minimap" width="416" height="288"></canvas>
       </div>
-      <div id="viewNote" class="panel" hidden><span>Press</span><kbd>I</kbd><span>for top-down</span></div>
       <div id="reticle" hidden aria-hidden="true">
         <svg viewBox="-26 -26 52 52">
           <circle r="14" stroke="#081821" stroke-width="4" fill="none" opacity=".85" />
