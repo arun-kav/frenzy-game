@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#061a20" />
+    <link rel="icon" href="/frenzy-game/evolution.svg" />
+    <link rel="preload" href="/frenzy-game/art/ink-bridges.webp" as="image" />
+
+    <title>Frenzy Game</title>
+    <script type="module" crossorigin src="/frenzy-game/assets/index-CMNQL2JQ.js"></script>
+    <link rel="modulepreload" crossorigin href="/frenzy-game/assets/front-portraits-DZQQ6z-F.js">
+    <link rel="modulepreload" crossorigin href="/frenzy-game/assets/day-portraits-C_141chi.js">
+    <link rel="modulepreload" crossorigin href="/frenzy-game/assets/river-portraits-BOB1w1JA.js">
+    <link rel="stylesheet" crossorigin href="/frenzy-game/assets/index-AdqShKXQ.css">
+  </head>
+  <body>
+    <main id="home">
+      <div class="splash"></div>
+      <nav id="navigation" aria-label="Main menu">
+        <button id="homePlay" title="Play" aria-label="Play">
+          <img class="crest" src="/frenzy-game/evolution.svg" alt="" />
+        </button>
+        <button id="skins" aria-label="Store" title="Skin store">
+          <i data-lucide="shopping-bag"></i><span>Store</span>
+        </button>
+        <button id="stats" aria-label="Stats" title="Stats">
+          <i data-lucide="trophy"></i><span>Stats</span>
+        </button>
+        <button id="instructions" aria-label="How to Play" title="How to Play">
+          <i data-lucide="book-open"></i><span>How to Play</span>
+        </button>
+      </nav>
+      <section class="stack" aria-label="Play Frenzy Game">
+        <h1><span>Frenzy</span> <small>Game</small></h1>
+        <form id="playForm">
+          <div class="field">
+            <button type="button" id="avatar" title="Edit portrait" aria-label="Edit portrait"></button>
+            <input
+              id="name"
+              maxlength="16"
+              placeholder="Name"
+              autocomplete="nickname"
+              aria-label="Player name"
+            />
+            <button type="button" id="random" title="Random name" aria-label="Random name">
+              <i data-lucide="dices"></i>
+            </button>
+          </div>
+          <div id="botSetting" class="settings"></div>
+          <button class="primary" id="play"><i data-lucide="swords"></i>Play Now</button>
+          <div class="pair">
+            <button type="button" class="secondary" id="create" aria-label="Create Room" title="Create Room">
+              <i data-lucide="users-round"></i>Create
+            </button>
+            <button type="button" class="secondary" id="join" aria-label="Join Room" title="Join Room">
+              <i data-lucide="log-in"></i>Join
+            </button>
+          </div>
+        </form>
+      </section>
+    </main>
+    <nav id="tools">
+      <button id="palette" class="round" aria-label="Change palette">
+        <i data-lucide="sun"></i><i data-lucide="moon"></i>
+      </button>
+      <button id="haptics" class="round" aria-label="Toggle haptics" title="Toggle haptics">
+        <i data-lucide="vibrate"></i><i data-lucide="vibrate-off"></i>
+      </button>
+      <button id="music" class="round" aria-label="Title music" title="Title music">
+        <i data-lucide="music"></i
+        ><svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M2 2 22 22 M9 5 21 3V15 M9 12v6 M17 15a3 3 0 0 0 4 3" />
+          <circle cx="6" cy="18" r="3" />
+        </svg>
+      </button>
+      <button id="sound" class="round" aria-label="Toggle sound" title="Toggle sound">
+        <i data-lucide="volume-2"></i><i data-lucide="volume-x"></i>
+      </button>
+      <button id="screen" class="round" aria-label="Toggle fullscreen" title="Toggle fullscreen">
+        <i data-lucide="maximize"></i>
+      </button>
+    </nav>
+    <div id="game" hidden>
+      <div id="world"></div>
+      <canvas id="labels"></canvas>
+      <div id="quip" role="status" hidden></div>
+      <div class="vignette"></div>
+      <div id="finisher" role="status" hidden><strong>Final Peck!</strong><span></span></div>
+      <div id="hud">
+        <div class="score">
+          <button class="round panel" id="menu" title="Game menu (Esc)" aria-label="Game menu">
+            <i data-lucide="menu"></i>
+          </button>
+          <span id="clock"></span>
+        </div>
+        <button id="viewRanks" title="Scoreboard (Tab)" aria-label="Scoreboard"></button>
+        <div id="feed"></div>
+        <div id="notice" role="status"></div>
+        <div id="center"></div>
+        <div id="info" class="panel">
+          <div id="hero"></div>
+          <div class="readout">
+            <div><b id="form"></b><span id="progress"></span></div>
+            <div class="hp">
+              <div id="bar">
+                <i></i><i></i><i></i
+                ><canvas id="torch" width="120" height="120" aria-hidden="true" hidden></canvas>
+              </div>
+              <span id="health"></span>
+            </div>
+          </div>
+          <div id="nextHero" hidden>
+            <svg
+              viewBox="0 0 28 32"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m3 7 9 9-9 9M15 7l9 9-9 9" /></svg
+            ><span id="nextPic"></span><b id="nextName"></b>
+          </div>
+        </div>
+        <div id="skills" class="panel">
+          <div>
+            <i data-lucide="mouse-pointer-2"></i><b id="skill"></b><em id="attackTime"></em>
+            <div id="attackBar"></div>
+          </div>
+          <div>
+            <i data-lucide="chevrons-up"></i><b>Dash</b><em id="dashTime"></em>
+            <div id="dashBar"></div>
+          </div>
+        </div>
+        <canvas id="minimap" width="416" height="288"></canvas>
+      </div>
+      <div id="reticle" hidden aria-hidden="true">
+        <svg viewBox="-26 -26 52 52">
+          <circle r="14" stroke="#081821" stroke-width="4" fill="none" opacity=".85" />
+          <circle
+            class="recharge"
+            r="14"
+            fill="none"
+            stroke="currentColor"
+            pathLength="1"
+            stroke-dasharray="1"
+            transform="rotate(-90)"
+          />
+          <g class="points" stroke="#081821" stroke-width="1.8" fill="currentColor" stroke-linejoin="round">
+            <path
+              d="M0 -8 -4 -19 0 -23 4 -19Z M0 8 -4 19 0 23 4 19Z M-8 0 -19 -4 -23 0 -19 4Z M8 0 19 -4 23 0 19 4Z"
+            />
+          </g>
+          <path d="M0 -4 4 0 0 4 -4 0Z" fill="#fffce4" stroke="#0c1d28" />
+          <g class="hit" opacity="0">
+            <path d="M-6 -6 -15 -15 M6 -6 15 -15 M-6 6 -15 15 M6 6 15 15" stroke="#722015" stroke-width="5" />
+            <path d="M-6 -6 -15 -15 M6 -6 15 -15 M-6 6 -15 15 M6 6 15 15" stroke="#fffbd9" stroke-width="3" />
+          </g>
+        </svg>
+      </div>
+      <div id="touch">
+        <div id="walk" class="stick"><span></span></div>
+        <div id="shoot" class="stick">
+          <span><i data-lucide="crosshair"></i></span>
+        </div>
+        <button id="boost" aria-label="Dash" class="round"><i data-lucide="chevrons-up"></i></button>
+      </div>
+    </div>
+    <dialog id="modal"><div id="content"></div></dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
