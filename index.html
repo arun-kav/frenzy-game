@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#061a20" />
-    <link rel="icon" href="/frenzy-game/evolution.svg" />
+    <link rel="icon" href="/frenzy-game/crest.svg" />
     <link rel="preload" href="/frenzy-game/art/linocut.webp" as="image" />
 
     <!-- Even if markup slipped through somewhere, only the game's own scripts can run. -->
@@ -16,8 +16,8 @@
     <meta name="description" content="Four friends. Nine animals. One lethal peck. Race from frog to penguin in Hear Ye, Fear Ye, a real-time multiplayer brawler." />
     <meta property="og:title" content="Hear Ye, Fear Ye" />
     <meta property="og:description" content="Four friends. Nine animals. One lethal peck. Join the race from frog to penguin." />
-    <script type="module" crossorigin src="/frenzy-game/assets/index-DJvVb-9r.js"></script>
-    <link rel="stylesheet" crossorigin href="/frenzy-game/assets/index-CIo09sFv.css">
+    <script type="module" crossorigin src="/frenzy-game/assets/index-C30F0gad.js"></script>
+    <link rel="stylesheet" crossorigin href="/frenzy-game/assets/index-CmOHvUsN.css">
   </head>
   <body>
     <main id="home">
@@ -26,7 +26,7 @@
       </div>
       <nav id="navigation" aria-label="Main menu">
         <button id="homePlay" title="Play" aria-label="Play">
-          <img class="crest" src="/frenzy-game/evolution.svg" alt="" />
+          <img class="crest" src="/frenzy-game/crest.svg" alt="" />
         </button>
         <button id="skins" aria-label="Store" title="Skin store">
           <svg class="woodcut" aria-hidden="true"><use href="#cut-stall"></use></svg><span>Store</span>
@@ -55,7 +55,7 @@
             </button>
           </div>
           <div id="botSetting" class="settings"></div>
-          <button class="primary" id="play"><svg class="woodcut" aria-hidden="true"><use href="#cut-duel"></use></svg>Play Now</button>
+          <button class="primary" id="play"><svg class="woodcut" aria-hidden="true"><use href="#cut-hit"></use></svg>Play Now</button>
           <div class="pair">
             <button type="button" class="secondary" id="create" aria-label="Create Room" title="Create Room">
               <svg class="woodcut" aria-hidden="true"><use href="#cut-standard"></use></svg>Create
@@ -71,16 +71,13 @@
       <button id="palette" class="round" aria-label="Change palette">
         <svg class="woodcut" aria-hidden="true"><use href="#cut-sun"></use><use href="#cut-moon"></use></svg>
       </button>
-      <button id="haptics" class="round" aria-label="Toggle haptics" title="Toggle haptics">
-        <svg class="woodcut" aria-hidden="true"><use href="#cut-paw"></use><use href="#cut-crossout"></use></svg>
-      </button>
-      <button id="music" class="round" aria-label="Title music" title="Title music">
+      <button id="music" class="round" aria-label="Music">
         <svg class="woodcut" aria-hidden="true"><use href="#cut-lyre"></use><use href="#cut-crossout"></use></svg>
       </button>
-      <button id="sound" class="round" aria-label="Toggle sound" title="Toggle sound">
-        <svg class="woodcut" aria-hidden="true"><use href="#cut-horn"></use><use href="#cut-crossout"></use></svg>
+      <button id="preferences" class="round" aria-label="Settings" data-tip="Settings">
+        <svg class="woodcut" aria-hidden="true"><use href="#cut-gear"></use></svg>
       </button>
-      <button id="screen" class="round" aria-label="Toggle fullscreen" title="Toggle fullscreen">
+      <button id="screen" class="round" aria-label="Fullscreen">
         <svg class="woodcut" aria-hidden="true"><use href="#cut-expand"></use><use href="#cut-contract"></use></svg>
       </button>
     </nav>
@@ -91,7 +88,7 @@
       <div class="vignette"></div>
       <div id="finisher" role="status" hidden>
         <strong>Final Killcam</strong>
-        <div class="duel"><span></span><i data-lucide="swords"></i><em></em></div>
+        <div class="duel"><span></span><svg class="woodcut" aria-hidden="true"><use href="#cut-hit"></use></svg><em></em></div>
       </div>
       <div id="hud">
         <div class="score">
@@ -134,11 +131,11 @@
         </div>
         <div id="skills" class="panel">
           <div>
-            <i data-lucide="mouse-pointer-2"></i><b id="skill"></b><em id="attackTime"></em>
+            <svg class="woodcut" aria-hidden="true"><use href="#cut-hit"></use></svg><b id="skill"></b><em id="attackTime"></em>
             <div id="attackBar"></div>
           </div>
           <div>
-            <i data-lucide="chevrons-up"></i><b>Dash</b><em id="dashTime"></em>
+            <svg class="woodcut" aria-hidden="true"><use href="#cut-dash"></use></svg><b>Dash</b><em id="dashTime"></em>
             <div id="dashBar"></div>
           </div>
         </div>
@@ -171,9 +168,9 @@
       <div id="touch">
         <div id="walk" class="stick"><span></span></div>
         <div id="shoot" class="stick">
-          <span><i data-lucide="crosshair"></i></span>
+          <span><svg class="woodcut" aria-hidden="true"><use href="#cut-hit"></use></svg></span>
         </div>
-        <button id="boost" aria-label="Dash" class="round"><i data-lucide="chevrons-up"></i></button>
+        <button id="boost" aria-label="Dash" class="round"><svg class="woodcut" aria-hidden="true"><use href="#cut-dash"></use></svg></button>
       </div>
     </div>
     <dialog id="modal"><div id="content"></div></dialog>
