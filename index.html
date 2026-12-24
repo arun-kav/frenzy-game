@@ -16,26 +16,26 @@
     <meta name="description" content="Four friends. Nine animals. One lethal peck. Race from frog to penguin in Hear Ye, Fear Ye, a real-time multiplayer brawler." />
     <meta property="og:title" content="Hear Ye, Fear Ye" />
     <meta property="og:description" content="Four friends. Nine animals. One lethal peck. Join the race from frog to penguin." />
-    <script type="module" crossorigin src="/frenzy-game/assets/index-Dbw3uaSz.js"></script>
-    <link rel="stylesheet" crossorigin href="/frenzy-game/assets/index-CVd7N7sO.css">
+    <script type="module" crossorigin src="/frenzy-game/assets/index-DJvVb-9r.js"></script>
+    <link rel="stylesheet" crossorigin href="/frenzy-game/assets/index-CIo09sFv.css">
   </head>
   <body>
     <main id="home">
       <div class="splash" aria-hidden="true">
-        <div class="title-print"><canvas id="breeze" width="1024" height="941"></canvas></div>
+        <div class="title-print"><canvas id="breeze" width="1672" height="941"></canvas></div>
       </div>
       <nav id="navigation" aria-label="Main menu">
         <button id="homePlay" title="Play" aria-label="Play">
           <img class="crest" src="/frenzy-game/evolution.svg" alt="" />
         </button>
         <button id="skins" aria-label="Store" title="Skin store">
-          <i data-lucide="shopping-bag"></i><span>Store</span>
+          <svg class="woodcut" aria-hidden="true"><use href="#cut-stall"></use></svg><span>Store</span>
         </button>
         <button id="stats" aria-label="Stats" title="Stats">
-          <i data-lucide="trophy"></i><span>Stats</span>
+          <svg class="woodcut" aria-hidden="true"><use href="#cut-cup"></use></svg><span>Stats</span>
         </button>
         <button id="instructions" aria-label="How to Play" title="How to Play">
-          <i data-lucide="book-open"></i><span>How to Play</span>
+          <svg class="woodcut" aria-hidden="true"><use href="#cut-guide"></use></svg><span>How to Play</span>
         </button>
       </nav>
       <section class="stack" aria-label="Play Hear Ye, Fear Ye">
@@ -51,17 +51,17 @@
               aria-label="Player name"
             />
             <button type="button" id="random" title="Random name" aria-label="Random name">
-              <i data-lucide="dices"></i>
+              <svg class="woodcut" aria-hidden="true"><use href="#cut-die"></use></svg>
             </button>
           </div>
           <div id="botSetting" class="settings"></div>
-          <button class="primary" id="play"><i data-lucide="swords"></i>Play Now</button>
+          <button class="primary" id="play"><svg class="woodcut" aria-hidden="true"><use href="#cut-duel"></use></svg>Play Now</button>
           <div class="pair">
             <button type="button" class="secondary" id="create" aria-label="Create Room" title="Create Room">
-              <i data-lucide="users-round"></i>Create
+              <svg class="woodcut" aria-hidden="true"><use href="#cut-standard"></use></svg>Create
             </button>
             <button type="button" class="secondary" id="join" aria-label="Join Room" title="Join Room">
-              <i data-lucide="log-in"></i>Join
+              <svg class="woodcut" aria-hidden="true"><use href="#cut-letter"></use></svg>Join
             </button>
           </div>
         </form>
@@ -69,30 +69,19 @@
     </main>
     <nav id="tools">
       <button id="palette" class="round" aria-label="Change palette">
-        <i data-lucide="sun"></i><i data-lucide="moon"></i>
+        <svg class="woodcut" aria-hidden="true"><use href="#cut-sun"></use><use href="#cut-moon"></use></svg>
       </button>
       <button id="haptics" class="round" aria-label="Toggle haptics" title="Toggle haptics">
-        <i data-lucide="vibrate"></i><i data-lucide="vibrate-off"></i>
+        <svg class="woodcut" aria-hidden="true"><use href="#cut-paw"></use><use href="#cut-crossout"></use></svg>
       </button>
       <button id="music" class="round" aria-label="Title music" title="Title music">
-        <i data-lucide="music"></i
-        ><svg
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="M2 2 22 22 M9 5 21 3V15 M9 12v6 M17 15a3 3 0 0 0 4 3" />
-          <circle cx="6" cy="18" r="3" />
-        </svg>
+        <svg class="woodcut" aria-hidden="true"><use href="#cut-lyre"></use><use href="#cut-crossout"></use></svg>
       </button>
       <button id="sound" class="round" aria-label="Toggle sound" title="Toggle sound">
-        <i data-lucide="volume-2"></i><i data-lucide="volume-x"></i>
+        <svg class="woodcut" aria-hidden="true"><use href="#cut-horn"></use><use href="#cut-crossout"></use></svg>
       </button>
       <button id="screen" class="round" aria-label="Toggle fullscreen" title="Toggle fullscreen">
-        <i data-lucide="maximize"></i>
+        <svg class="woodcut" aria-hidden="true"><use href="#cut-expand"></use><use href="#cut-contract"></use></svg>
       </button>
     </nav>
     <div id="game" hidden>
