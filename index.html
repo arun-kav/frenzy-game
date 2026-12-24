@@ -12,13 +12,18 @@
       http-equiv="Content-Security-Policy"
       content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' ws: wss: data: blob:; object-src 'none'; base-uri 'none'; form-action 'self'"
     />
-    <title>Frenzy Game</title>
-    <script type="module" crossorigin src="/frenzy-game/assets/index-Cmha5pJN.js"></script>
-    <link rel="stylesheet" crossorigin href="/frenzy-game/assets/index-B0NODflb.css">
+    <title>Hear Ye, Fear Ye</title>
+    <meta name="description" content="Four friends. Nine animals. One lethal peck. Race from frog to penguin in Hear Ye, Fear Ye, a real-time multiplayer brawler." />
+    <meta property="og:title" content="Hear Ye, Fear Ye" />
+    <meta property="og:description" content="Four friends. Nine animals. One lethal peck. Join the race from frog to penguin." />
+    <script type="module" crossorigin src="/frenzy-game/assets/index-Dbw3uaSz.js"></script>
+    <link rel="stylesheet" crossorigin href="/frenzy-game/assets/index-CVd7N7sO.css">
   </head>
   <body>
     <main id="home">
-      <div class="splash"></div>
+      <div class="splash" aria-hidden="true">
+        <div class="title-print"><canvas id="breeze" width="1024" height="941"></canvas></div>
+      </div>
       <nav id="navigation" aria-label="Main menu">
         <button id="homePlay" title="Play" aria-label="Play">
           <img class="crest" src="/frenzy-game/evolution.svg" alt="" />
@@ -33,8 +38,8 @@
           <i data-lucide="book-open"></i><span>How to Play</span>
         </button>
       </nav>
-      <section class="stack" aria-label="Play Frenzy Game">
-        <h1><span>Frenzy</span> <small>Game</small></h1>
+      <section class="stack" aria-label="Play Hear Ye, Fear Ye">
+        <h1><span>Hear Ye,</span> <span>Fear Ye</span></h1>
         <form id="playForm">
           <div class="field">
             <button type="button" id="avatar" title="Edit portrait" aria-label="Edit portrait"></button>

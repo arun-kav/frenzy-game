@@ -1,4 +1,4 @@
-# Frenzy Game
+# Hear Ye, Fear Ye
 
 [Open the playtest](https://arun-kav.github.io/frenzy-game/)
 
